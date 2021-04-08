@@ -1,7 +1,11 @@
-### rest api 설계 방법
+### [rest api 설계 가이드](https://sanghaklee.tistory.com/57)
 
+1. URL Rule
 - 리소스 식별, URI 계층 구조 활용
-
+- _(underbar) 대신 -(dash) 사용하기
+- 소문자 사용하기
+- 행위(method)는 URL에 포함하지 않는다.
+- 컨트롤 자원을 의미하는 UR 예외적으로 동사를 허용한다.
 
 
 ### 카드(To-Do-List)
