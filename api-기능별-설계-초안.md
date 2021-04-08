@@ -1,4 +1,4 @@
-### [rest api 설계 가이드](https://sanghaklee.tistory.com/57)
+## [rest api 설계 가이드](https://sanghaklee.tistory.com/57)
 
 1. URL Rule
 - 리소스 식별, URI 계층 구조 활용
