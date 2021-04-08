@@ -1,6 +1,6 @@
 ## [rest api 설계 가이드](https://sanghaklee.tistory.com/57)
 
-1. URL Rule
+### 2. URL Rule
 - 리소스 식별, URI 계층 구조 활용
 - _(underbar) 대신 -(dash) 사용하기
 - 소문자 사용하기
