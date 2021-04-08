@@ -13,7 +13,7 @@
 | 기능           | HTTP 메서드 | URI             |
 | -------------- | ----------- | --------------- |
 | 카드 전체 조회 | GET         | /todo/cards     |
-| 카드 추가      | GET         | /todo/card      |
+| 카드 추가      | POST         | /todo/card      |
 | 카드 수정      | UPDATE      | /todo/card/{id} |
 | 카드 삭제      | DELETE      | /todo/card/{id} |
 
