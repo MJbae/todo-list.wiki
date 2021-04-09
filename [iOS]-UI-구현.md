@@ -1,5 +1,5 @@
 ### iOS part
-👨🏻‍💻 Aiden 👩🏻‍💻 Lollo
+`👨🏻‍💻 Aiden` `👩🏻‍💻 Lollo`
 
 ## Rules
 1. `StoryBoard` or `Code` -> `StoryBoard`
@@ -9,7 +9,7 @@
 
 
 ## Main UI
-by 👨🏻‍💻 Aiden 👩🏻‍💻 Lollo
+by `👨🏻‍💻 Aiden` `👩🏻‍💻 Lollo`
 
 목표: 메인 화면을 구성한다.
 
