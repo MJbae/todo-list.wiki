@@ -170,12 +170,12 @@
     {
         "status": "success",
         "data": {
-            "doing": 
+            "todos": [
                 {
                     "id": 1,
                     "title": "Mobility",
-                    "content": "If we bypass the driver, we can get to the SMS firewall through the haptic HTTP microchip!",
-                    "createdAt": "1617880934"
+                    "content": "If we bypass the driver, we can get to the SMS firewall through the haptic HTTP microchip!",           
+    								"createdAt": "1617880934"
                 },
                 {
                     "id": 2,
@@ -192,10 +192,10 @@
                 {
                     "id": 4,
                     "title": "Mobility",
-                    "content": "If we bypass the driver, we can get to the SMS firewall through the haptic HTTP microchip!",
-                    "createdAt": "1617880934"
+                    "content": "If we bypass the driver, we can get to the SMS firewall through the haptic HTTP microchip!",           
+    								"createdAt": "1617880934"
                 }
             ]
-    	    },
+        }
     }
     ```
