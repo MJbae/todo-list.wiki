@@ -51,3 +51,8 @@ UIView.animate(withDuration: transitionDuration(using: transitionContext),
      transitionContext.completeTransition(true)
 }
 ```
+
+현재 화면 (4월 9일 14시)
+
+![0409](https://user-images.githubusercontent.com/72188416/114130444-8d704f00-993b-11eb-8156-ef18018a47aa.gif)
+
