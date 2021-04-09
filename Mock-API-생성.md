@@ -1,4 +1,4 @@
-### Mock API 생성
+## Mock API 생성
 
 - Postman Mock Server 사용
 - Get Test
