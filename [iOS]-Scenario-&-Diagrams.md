@@ -3,7 +3,7 @@
 
 <br>
 
-## #1 기존에 저장한 todo 목록을 불러온다
+## #1 앱을 실행하여 기존에 저장한 todo 목록을 불러온다
 ### 실행 화면
 ![1get](https://user-images.githubusercontent.com/72188416/114976598-30d3dd80-9ec1-11eb-85b2-3cb4b0b26c22.gif)
 
@@ -16,7 +16,7 @@
 
 <br>
 
-## #2 새로운 todo `친목도모`를 추가한다 
+## #2 새로운 todo `친목도모 치맥`을 추가한다 
 ### 실행 화면
 ![2post](https://user-images.githubusercontent.com/72188416/114976596-303b4700-9ec1-11eb-8fb9-d8e2409139da.gif)
 
@@ -33,7 +33,7 @@
 
 <br>
 
-## #3 `친목도모`의 카테고리를 이동한다
+## #3 `친목도모 치맥`의 카테고리를 이동한다
 ### 실행 화면
 ![3put](https://user-images.githubusercontent.com/72188416/114976593-2fa2b080-9ec1-11eb-8110-82951fbee2bd.gif)
 
@@ -45,7 +45,7 @@
 
 <br>
 
-## #4 완료한 `친목도모` 및 관련 todo를 삭제한다
+## #4 `친목도모 치맥`과 `어색한 스크럼` todo를 삭제한다
 ### 실행 화면
 ![4delete](https://user-images.githubusercontent.com/72188416/114976591-2f0a1a00-9ec1-11eb-92fb-b214e4afc73e.gif)
 
