@@ -66,3 +66,7 @@
 
 - Main View Controller에서 동작이 발생하면 Task Manager를 업데이트한다. 
 - Side Menu는 TaskFindable 인터페이스를 통해 DataSource에게 Task 정보를 넘기고, View에 표시하게 된다. 
+
+<br>
+
+<img width="750" alt="ㅋㅋㅋㅋ" src="https://user-images.githubusercontent.com/72188416/114982840-e5bec800-9eca-11eb-8b1b-da51344224c5.png">
