@@ -1,4 +1,4 @@
-## 스토리 테마
+## 시나리오
 첫 팀 프로젝트에 도전한 `TEAM 5`의 todo 관리
 
 <br>
@@ -25,6 +25,11 @@
 
 - `Add ToDo View Controller`가 `Card Addable`의 인터페이스를 통해 추가할 ToDo를 `Main View Controller`로 전달하면,
 - `Main View Controller`는 `Server`에 request를 보내고, reponse를 받으면 `Card Manager`를 업데이트 한다. 
+
+#### Notification
+- input: `Card Protocol Object` -> `Main View Controller`
+- output: `Card Manager Object` -> 각 `Todo View Controller`
+
 
 <br>
 
@@ -57,4 +62,7 @@
 ![5history](https://user-images.githubusercontent.com/72188416/114976578-29accf80-9ec1-11eb-9522-fed8cd3acd08.gif)
 
 ### 내부 구조
-<이미지>
+<img width="750" alt="Side Menu" src="https://user-images.githubusercontent.com/72188416/114980838-0afe0700-9ec8-11eb-9a6b-dd23b4fcf15e.png">
+
+- Main View Controller에서 동작이 발생하면 Task Manager를 업데이트한다. 
+- Side Menu는 TaskFindable 인터페이스를 통해 DataSource에게 Task 정보를 넘기고, View에 표시하게 된다. 
