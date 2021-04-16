@@ -33,7 +33,7 @@
 
 ## 5. 실행 후의 동작 history를 확인한다 
 ### 실행 화면
-![05history](https://user-images.githubusercontent.com/72188416/114975041-82c73400-9ebe-11eb-95fe-16a099073f1e.gif)
+![05history](https://user-images.githubusercontent.com/72188416/114975879-ef8efe00-9ebf-11eb-92b8-218db4c61316.gif)
 
 ### 내부 구조
 <이미지>
