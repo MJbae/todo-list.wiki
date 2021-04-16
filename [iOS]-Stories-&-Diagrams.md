@@ -7,14 +7,14 @@
 ![1get](https://user-images.githubusercontent.com/72188416/114976598-30d3dd80-9ec1-11eb-85b2-3cb4b0b26c22.gif)
 
 ### 내부 구조 (GET)
-<이미지>
+<img width="750" alt="GET" src="https://user-images.githubusercontent.com/72188416/114978119-bfe1f500-9ec3-11eb-9ce9-9c653cba3f59.png">
 
 ## 2. 새로운 todo `친목도모`를 추가한다 
 ### 실행 화면
 ![2post](https://user-images.githubusercontent.com/72188416/114976596-303b4700-9ec1-11eb-8fb9-d8e2409139da.gif)
 
 ### 내부 구조 (POST)
-<이미지>
+<img width="750" alt="POST" src="https://user-images.githubusercontent.com/72188416/114978131-c3757c00-9ec3-11eb-9490-2ad68e1cc4a9.png">
 
 
 ## 3. `친목도모`의 카테고리를 이동한다
