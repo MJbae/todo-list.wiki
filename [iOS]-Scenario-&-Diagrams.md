@@ -1,7 +1,5 @@
 ## 시나리오
-첫 팀 프로젝트에 도전한 `TEAM 5`의 todo, 
-
-둘째주의 Big Event 치맥 todo 관리하기
+첫 팀 프로젝트에 도전한 `TEAM 5`의 todo-list, 둘째주의 Big Event **치맥 todo** 관리하기
 
 <br>
 
