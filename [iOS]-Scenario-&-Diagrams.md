@@ -40,7 +40,7 @@
 ![3put](https://user-images.githubusercontent.com/72188416/114976593-2fa2b080-9ec1-11eb-8110-82951fbee2bd.gif)
 
 ### 내부 구조 (PUT)
-<img width="750" alt="PUT" src="https://user-images.githubusercontent.com/72188416/114979412-ccffe380-9ec5-11eb-991b-8bf7096d10b0.png">
+<img width="750" alt="PUT 최종" src="https://user-images.githubusercontent.com/72188416/114991512-a006fd00-9ed4-11eb-9e4c-3475c5544d2c.png">
 
 - 드롭하는 카테고리의 `Drop Delegate`가 `Main View Controller`에 `Notification`을 보내면 `Main View Controller`가 PUT request를 보낸다.
 - response를 받으면 `Main View Controller`는 전체 `Table View`를 업데이트하도록 `Card Manager`의 메소드를 실행한다.
